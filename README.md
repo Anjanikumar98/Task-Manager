@@ -1,6 +1,5 @@
-Developed a comprehensive task management web application using PHP, MySQL, JavaScript, HTML5, and CSS3, 
-featuring user authentication, CRUD operations, real-time search/filtering, and responsive design with modern UI/UX principles.
-Implemented secure backend architecture with RESTful API endpoints, PDO-based database interactions, password hashing, 
-session management, and input validation, ensuring data security and optimal performance.
-Built dynamic frontend features including modal-based editing, real-time form validation, keyboard shortcuts, AJAX-powered filtering, 
-and mobile-responsive design using CSS Grid/Flexbox and ES6+ JavaScript.
+Developed a full-featured task management web application using PHP, MySQL, JavaScript (ES6+), HTML5, and CSS3,
+featuring secure user authentication, robust CRUD operations, real-time search and filtering, and a responsive, modern UI/UX. 
+Designed a secure backend architecture with RESTful API endpoints, PDO-based database interactions, password hashing, session management, 
+and comprehensive input validation to ensure data integrity and high performance. Built dynamic frontend components, including modal-based editing, 
+instant form validation, keyboard shortcuts, AJAX-powered interactions, and mobile-optimized layouts utilizing CSS Grid and Flexbox.
